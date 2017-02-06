@@ -9,6 +9,10 @@ Para crear las imágenes con las dimensiones adecuadas se recomienda usar la her
 
 Para comprimir las imágenes para una carga óptima del sitio antes de subirlas al hosting de imágenes se recomienda utilizar la herramienta https://compressor.io/
 
+**Formato**
+
+* JPG
+
 **Hosting de imágenes**
 
 De preferencia http://imgur.com/
