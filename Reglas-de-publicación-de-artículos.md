@@ -2,8 +2,8 @@
 
 **Dimensión de imagen (Cover)**
 
-* **Ancho**: 1400px
-* **Alto**: 2500px
+* **Ancho**: 2500px
+* **Alto**: 1400px
 
 Para crear las imágenes con las dimensiones adecuadas se recomienda usar la herramienta https://www.canva.com/
 
