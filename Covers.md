@@ -14,3 +14,7 @@ Una lista de cover para reutilizar en publicaciones
 **LoopBack**
 
 * http://i.imgur.com/Sy52dE6.jpg
+
+**GhostJS**
+
+* http://i.imgur.com/AcwJBpG.png
